@@ -31,20 +31,20 @@ To use the Patron token mentioned earlier, open PKSM's Settings and tap the four
 
 **Patron Code** is where you'll enter the token that FlagBot made for you. Pressing `≡` will bring up a keyboard where you can type in your token manually or press the **QR Scanner** button beneath the keyboard to scan the QR code that came in FlagBot's message.
 
-**Use Alpha Builds**, along with **Automatically Update PKSM** (under **Misc**) and **Patron Code**, determines what PKSM checks for when looking for updates, as this table explains:
-
-| Update PKSM | Alpha Builds | Code    | PKSM version              | Mystery Gift DB |
-| :---------: | :----------: | ------- | ------------------------- | --------------- |
-|     Yes     |     Yes      | valid   | newest release/nightly    | latest          |
-|     Yes     |     Yes      | invalid | latest release (if newer) | latest          |
-|     Yes     |      No      | any     | latest release (if newer) | latest          |
-|     No      |    Yes/No    | any     | no update                 | no update       |
-
-> ### Note About Alpha Builds
-> For the most part you can safely use nightlies as you would the releases. Once in a while, though, a nightly will be made that isn't entirely stable. This is rare and will be accompanied by a post mentioning the instability, along with a ping of the *Patron* role.
->
-> We only keep nightly builds that are from the last 7 days. If a nightly build is older than 7 days, and it's not the only one from that time, it gets deleted.
-
+[//] # **Use Alpha Builds**, along with **Automatically Update PKSM** (under **Misc**) and **Patron Code**, determines what PKSM checks for when looking for updates, as this table explains:
+[//] # 
+[//] # | Update PKSM | Alpha Builds | Code    | PKSM version              | Mystery Gift DB |
+[//] # | :---------: | :----------: | ------- | ------------------------- | --------------- |
+[//] # |     Yes     |     Yes      | valid   | newest release/nightly    | latest          |
+[//] # |     Yes     |     Yes      | invalid | latest release (if newer) | latest          |
+[//] # |     Yes     |      No      | any     | latest release (if newer) | latest          |
+[//] # |     No      |    Yes/No    | any     | no update                 | no update       |
+[//] # 
+[//] # > ### Note About Alpha Builds
+[//] # > For the most part you can safely use nightlies as you would the releases. Once in a while, though, a nightly will be made that isn't entirely stable. This is rare and will be accompanied by a post mentioning the instability, along with a ping of the *Patron* role.
+[//] # >
+[//] # > We only keep nightly builds that are from the last 7 days. If a nightly build is older than 7 days, and it's not the only one from that time, it gets deleted.
+[//] # 
 
 ## Website
 There's also a small reward on our website, specifically on the [GPSS page](https://flagbrew.org/gpss). Uploads from PKSM with a valid Patron code are flagged and have a glow effect applied to their summaries on the list.
