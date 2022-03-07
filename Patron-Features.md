@@ -34,15 +34,23 @@ To use the Patron token mentioned earlier, open PKSM's Settings and tap the four
 [//]: <> (**Use Alpha Builds**, along with **Automatically Update PKSM** (under **Misc**) and **Patron Code**, determines what PKSM checks for when looking for updates, as this table explains:)
 
 [//]: <> (| Update PKSM | Alpha Builds | Code    | PKSM version              | Mystery Gift DB |)
+
 [//]: <> (| :---------: | :----------: | ------- | ------------------------- | --------------- |)
+
 [//]: <> (|     Yes     |     Yes      | valid   | newest release/nightly    | latest          |)
+
 [//]: <> (|     Yes     |     Yes      | invalid | latest release (if newer) | latest          |)
+
 [//]: <> (|     Yes     |      No      | any     | latest release (if newer) | latest          |)
+
 [//]: <> (|     No      |    Yes/No    | any     | no update                 | no update       |)
 
 [//]: <> (> ### Note About Alpha Builds)
+
 [//]: <> (> For the most part you can safely use nightlies as you would the releases. Once in a while, though, a nightly will be made that isn't entirely stable. This is rare and will be accompanied by a post mentioning the instability, along with a ping of the *Patron* role.)
+
 [//]: <> (>)
+
 [//]: <> (> We only keep nightly builds that are from the last 7 days. If a nightly build is older than 7 days, and it's not the only one from that time, it gets deleted.)
 
 ## Website
